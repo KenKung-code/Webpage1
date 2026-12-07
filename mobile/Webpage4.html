@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffe UP | ทายรับส่วนลด</title>
+    <!-- เรียกใช้ไฟล์ CSS สำหรับตกแต่งหน้าเว็บและควบคุมการแสดงผลผลแบบทดสอบ -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ส่วนหัวแสดงชื่อร้านและลิงก์สำหรับเปลี่ยนไปหน้าอื่น -->
+    <header class="site-header">
+        <a class="logo" href="Webpage1.html">Caffe UP</a>
+        <nav>
+            <!-- แต่ละลิงก์พาไปยังหน้าแรก หน้าเมนู หรือหน้าแบบทดสอบ -->
+            <a href="Webpage1.html">หน้าแรก</a>
+            <a href="Webpage2.html">เมนู</a>
+            <a class="active" href="Webpage4.html">รับส่วนลด</a>
+        </nav>
+    </header>
+
+    <!-- พื้นที่เนื้อหาหลักของหน้า ใช้ class เพื่อกำหนดรูปแบบจาก style.css -->
+    <main class="content discount-section">
+        <!-- หัวข้อกิจกรรมและคำชี้แจงวิธีรับส่วนลด -->
+        <p class="eyebrow">กิจกรรมพิเศษสำหรับแฟนอนิเมะ</p>
+        <h1>ทายชื่อ 7 ประหลาดแห่งซือไหล่เค้อ</h1>
+        <p>เลือกชื่อสมาชิกให้ตรงกับคำใบ้ทั้ง 7 ข้อ แล้วรับส่วนลด 10% ที่ Caffe UP</p>
+
+        <!-- รวมคำถามทั้งหมดไว้ในฟอร์ม; fieldset แบ่งคำถามและ radio ให้เลือกได้ข้อเดียวต่อกลุ่ม name -->
+        <form class="discount-quiz">
+            <!-- ข้อ 1: id ของคำตอบถูกใช้ให้ CSS ตรวจว่าตอบถูกครบทุกข้อหรือยัง -->
+            <fieldset class="quiz-question">
+                <legend>1. ผู้ที่ใช้หญ้าเงินครามและกลายเป็นเทพสององค์ในอนาคตคือใคร?</legend>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q1" value="dai"> ไต้ มู่ไป๋</label>
+                    <label><input type="radio" name="q1" value="tang" id="q1-correct"> ถังซาน</label>
+                    <label><input type="radio" name="q1" value="oscar"> ออสการ์</label>
+                </div>
+            </fieldset>
+
+            <!-- ข้อ 2: ตัวเลือกในข้อนี้ใช้ name เดียวกันเพื่อให้เลือกได้เพียงคำตอบเดียว -->
+            <fieldset class="quiz-question">
+                <legend>2. สมาชิกผู้หญิงที่มีหูกระต่ายและใช้วิญญาณยุทธ์สายกระต่ายอรชรคือใคร?</legend>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q2" value="rongrong"> หนิงหรงหรง</label>
+                    <label><input type="radio" name="q2" value="zhu"> จูจู๋ชิง</label>
+                    <label><input type="radio" name="q2" value="xiao" id="q2-correct"> เสี่ยวอู่</label>
+                </div>
+            </fieldset>
+
+            <!-- ข้อ 3: แต่ละข้อใช้ name ไม่ซ้ำกัน จึงเลือกคำตอบแยกจากข้ออื่นได้ -->
+            <fieldset class="quiz-question">
+                <legend>3. พี่ใหญ่ผู้ใช้วิญญาณยุทธ์พยัคฆ์ขาว คือใคร?</legend>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q3" value="dai" id="q3-correct"> ไต้ มู่ไป๋</label>
+                    <label><input type="radio" name="q3" value="ma"> หม่า หงจวิ้น</label>
+                    <label><input type="radio" name="q3" value="tang"> ถังซาน</label>
+                </div>
+            </fieldset>
+
+            <!-- ข้อ 4: id q4-correct ระบุคำตอบที่ CSS ใช้ตรวจสำหรับข้อนี้ -->
+            <fieldset class="quiz-question">
+                <legend>4. ผู้ใช้วิญญาณยุทธ์แมวปีศาจเร้นลับ คือใคร?</legend>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q4" value="xiao"> เสี่ยวอู่</label>
+                    <label><input type="radio" name="q4" value="zhu" id="q4-correct"> จูจู๋ชิง</label>
+                    <label><input type="radio" name="q4" value="rongrong"> หนิงหรงหรง</label>
+                </div>
+            </fieldset>
+
+            <!-- ข้อ 5: id q5-correct ระบุคำตอบที่ CSS ใช้ตรวจสำหรับข้อนี้ -->
+            <fieldset class="quiz-question">
+                <legend>5. ผู้ใช้วิญญาณยุทธ์สายอาหาร ผู้สร้างไส้กรอก คือใคร?</legend>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q5" value="oscar" id="q5-correct"> ออสการ์</label>
+                    <label><input type="radio" name="q5" value="ma"> หม่า หงจวิ้น</label>
+                    <label><input type="radio" name="q5" value="dai"> ไต้ มู่ไป๋</label>
+                </div>
+            </fieldset>
+
+            <!-- ข้อ 6: id q6-correct ระบุคำตอบที่ CSS ใช้ตรวจสำหรับข้อนี้ -->
+            <fieldset class="quiz-question">
+                <legend>6. คุณหนูจากตระกูลหอแก้วเจ็ดสมบัติ คือใคร?</legend>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q6" value="tang"> ถังซาน</label>
+                    <label><input type="radio" name="q6" value="rongrong" id="q6-correct"> หนิงหรงหรง</label>
+                    <label><input type="radio" name="q6" value="xiao"> เสี่ยวอู่</label>
+                </div>
+            </fieldset>
+
+            <!-- ข้อ 7: id q7-correct ระบุคำตอบที่ CSS ใช้ตรวจสำหรับข้อนี้ -->
+            <fieldset class="quiz-question">
+                <legend>7. สมาชิกผู้ใช้วิญญาณยุทธ์ไก่หงส์เพลิง คือใคร?</legend>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q7" value="ma" id="q7-correct"> หม่า หงจวิ้น</label>
+                    <label><input type="radio" name="q7" value="oscar"> ออสการ์</label>
+                    <label><input type="radio" name="q7" value="zhu"> จูจู๋ชิง</label>
+                </div>
+            </fieldset>
+
+            <!-- แสดงคำแนะนำระหว่างที่ยังตอบไม่ครบทั้ง 7 ข้อ; CSS จะซ่อนเมื่อเลือกครบ -->
+            <p class="quiz-hint">เลือกคำตอบให้ครบทั้ง 7 ข้อเพื่อรับคูปองส่วนลด</p>
+            <!-- CSS จะแสดงส่วนนี้เมื่อเลือกครบทุกข้อแต่มีอย่างน้อยหนึ่งข้อที่ตอบผิด -->
+            <div class="quiz-failure" role="status">
+                <p>คุณไม่ได้รับส่วนลด แต่ยังสามารถไปชำระเงินได้</p>
+                <a class="button" href="Webpage3.html">ไปหน้าชำระเงิน</a>
+            </div>
+            <!-- CSS จะแสดงส่วนนี้เมื่อเลือก id คำตอบถูกครบทั้ง 7 ข้อ -->
+            <div class="discount-reward" role="status">
+                <p class="eyebrow">ทายถูกครบแล้ว!</p>
+                <h2>รับส่วนลด 10%</h2>
+                <p>แจ้งรหัส <strong>SEVEN7</strong> กับพนักงานเมื่อสั่งเครื่องดื่ม</p>
+                <a class="button" href="Webpage3.html">ไปหน้าชำระเงิน</a>
+            </div>
+        </form>
+
+        <!-- ลิงก์กลับไปหน้าเมนูเพื่อเลือกเครื่องดื่ม -->
+        <a class="button button-secondary" href="Webpage2.html">กลับไปหน้าเมนู</a>
+    </main>
+
+    <!-- ส่วนท้ายแสดงข้อความขอบคุณ -->
+    <footer>
+        <p>ขอบคุณที่ร่วมสนุกกับ Caffe UP</p>
+    </footer>
+</body>
+</html>

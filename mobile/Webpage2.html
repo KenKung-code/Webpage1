@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffe UP | เมนู</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="Webpage1.html">Caffe UP</a>
+        <nav>
+            <a href="Webpage1.html">หน้าแรก</a>
+            <a class="active" href="Webpage2.html">เมนู</a>
+            <a href="Webpage3.html">ชำระเงิน</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <p class="eyebrow">เลือกเครื่องดื่มที่ชอบ</p>
+        <h1>เมนูเครื่องดื่ม</h1>
+        <p>กาแฟสดชงใหม่ทุกแก้ว</p>
+
+        <form id="menu-selection-form" action="Webpage4.html" method="get">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">เมนู</th>
+                        <th scope="col">ราคา</th>
+                        <th scope="col">เลือก</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>เอสเปรสโซ</td>
+                        <td>50 บาท</td>
+                        <td><label class="menu-choice"><input type="radio" name="drink" value="espresso" aria-label="เลือกเอสเปรสโซ" required> เลือก</label></td>
+                    </tr>
+                    <tr>
+                        <td>คาปูชิโน</td>
+                        <td>60 บาท</td>
+                        <td><label class="menu-choice"><input type="radio" name="drink" value="cappuccino" aria-label="เลือกคาปูชิโน" required> เลือก</label></td>
+                    </tr>
+                    <tr>
+                        <td>ลาเต้</td>
+                        <td>55 บาท</td>
+                        <td><label class="menu-choice"><input type="radio" name="drink" value="latte" aria-label="เลือกลาเต้" required> เลือก</label></td>
+                    </tr>
+                </tbody>
+            </table>
+            <button class="button" type="submit">เลือกเมนูแล้ว ไปทำแบบทดสอบส่วนลด</button>
+        </form>
+        <a class="button button-secondary" href="Webpage3.html">ไปหน้าชำระเงิน</a>
+    </main>
+
+    <footer>
+        <p><a href="Webpage1.html">กลับไปหน้าแรก</a></p>
+    </footer>
+</body>
+</html>
